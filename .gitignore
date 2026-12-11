@@ -1,0 +1,30 @@
+# Logs de la API: se conserva solo la carpeta
+/logs/*
+!/logs/.gitkeep
+*.log
+
+# Variables de entorno locales (usa .env.example como guía)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Pruebas y herramientas
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
